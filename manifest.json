@@ -1,0 +1,16 @@
+{
+  "name": "QuickBill - Smart Invoice & Receipt Generator",
+  "short_name": "QuickBill",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f1f5f9",
+  "theme_color": "#1e293b",
+  "description": "Fast offline invoice and receipt maker with PDF export and multi-currency support.",
+  "icons": [
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
